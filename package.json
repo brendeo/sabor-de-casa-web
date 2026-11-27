@@ -1,0 +1,17 @@
+{
+  "name": "sabor-de-casa-web",
+  "version": "1.0.0",
+  "description": "Cardápio digital para a Marmitaria Sabor de Casa (N695 - UNIFOR)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "docx": "^9.5.1",
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
